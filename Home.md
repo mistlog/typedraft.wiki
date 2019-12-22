@@ -34,6 +34,15 @@ Algorithm is implemented in typedraft and some examples are:
 
 Latex and diagram are not displayed in github, so you may want to download them and use the [plugin](https://github.com/shd101wyy/markdown-preview-enhanced) to view them.
 
+## [Jack VM](https://github.com/mistlog/jack-vm)
+
+It's a stack based vm, moderate sized so that it's suitable for demonstrating the use of literate programming in a complex project.
+
+* [command](https://github.com/mistlog/jack-vm/blob/master/source-view/core/command.md)
+* [memory](https://github.com/mistlog/jack-vm/blob/master/source-view/core/memory.md)
+* [stack](https://github.com/mistlog/jack-vm/blob/master/source-view/core/stack.md)
+* [vm](https://github.com/mistlog/jack-vm/blob/master/source-view/core/vm.md)
+* [parser](https://github.com/mistlog/jack-vm/blob/master/source-view/parser/parser.md)
 
 # TypeDraft in 5 minutes
 
