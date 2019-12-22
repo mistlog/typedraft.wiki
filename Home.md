@@ -8,6 +8,9 @@ You can have a try directly in https://repl.it/@mistlog/typedraft-quick-start
 
 Then Let’s get started!
 
+* TypeDraft in 5 minutes
+* Concept
+
 # TypeDraft in 5 minutes
 
 You can install it globally to use it as a CLI tool:
@@ -143,3 +146,15 @@ export interface IDSL {
 
 Thus a DSL is just a "statements to statements" translator. TypeDraft uses babel to transform your code, thus "write a DSL" === "write a babel plugin", but it can be applied in any part of your code. You can treat this feature as "local babel".
 
+## Literate Programming
+If we want to write code following our design, we should change the order of code. As we have local context, we can rearrange the code in function. However, we also write class code, thus we need a counterpart in the world of class, and the following syntax is proposed:
+
+```typescript
+<Foo/> + function Test(this: Foo, a: number, b: string){
+    //@ts-ignore
+    <Bar/>;
+    return a.toString()+b;
+};
+```
+
+In essence, we use ```JSX tag + fuction``` to express the intention that we want to "add" a method to class.
