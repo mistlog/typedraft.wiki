@@ -16,7 +16,7 @@ Then Let’s get started!
 Or dive into examples:
 ## [TypeDraft](https://github.com/mistlog/typedraft/tree/master/source-view)
 
-Typedraft is written in itself, instead of reading code, you may want to read document generated from code, because it's [in the order demanded by the logic and flow of our thoughts](https://en.wikipedia.org/wiki/Literate_programming). You can find them in [source-view](https://github.com/mistlog/typedraft/tree/master/source-view). Some examples are:
+Typedraft is written in itself, instead of reading code, you may want to read document generated from code(use tool [source-view](https://github.com/mistlog/source-view)), because it's [in the order demanded by the logic and flow of our thoughts](https://en.wikipedia.org/wiki/Literate_programming). You can find them in [source-view](https://github.com/mistlog/typedraft/tree/master/source-view). Some examples are:
 
 * [module](https://github.com/mistlog/typedraft/blob/master/source-view/code-object/module.md)
 * [local context](https://github.com/mistlog/typedraft/blob/master/source-view/code-object/local-context.md)
