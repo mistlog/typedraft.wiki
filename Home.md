@@ -8,7 +8,7 @@ You can have a try directly in https://repl.it/@mistlog/typedraft-quick-start
 
 Then Let’s get started!
 
-* TypeDraft in 5 minutes
+* [TypeDraft in 5 minutes](https://github.com/mistlog/typedraft/wiki#typedraft-in-5-minutes)
 * Concept
 
 # TypeDraft in 5 minutes
