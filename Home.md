@@ -25,6 +25,16 @@ Typedraft is written in itself, instead of reading code, you may want to read do
 * [transcriber](https://github.com/mistlog/typedraft/blob/master/source-view/core/transcriber.md)
 * [plugin-local-context](https://github.com/mistlog/typedraft/blob/master/source-view/plug-in/draft-plugin-local-context.md)
 
+## [Algorithm](https://github.com/mistlog/algorithm/tree/master/source-view)
+
+Algorithm is implemented in typedraft and some examples are:
+
+* [polynomial addition](https://github.com/mistlog/algorithm/blob/master/source-view/linear-list/polynomial-addition.md)
+* [topological sort](https://github.com/mistlog/algorithm/blob/master/source-view/linear-list/topological-sort.md)
+
+Latex and diagram are not displayed in github, so you may want to download them and use the [plugin](https://github.com/shd101wyy/markdown-preview-enhanced) to view them.
+
+
 # TypeDraft in 5 minutes
 
 You can install it globally to use it as a CLI tool:
