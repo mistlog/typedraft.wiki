@@ -1,7 +1,145 @@
+# Quick Start
+
 Welcome to the typedraft wiki!
 
 TypeDraft is a superset of typescript with built-in support for DSL extension and literate programming.
 
 You can have a try directly in https://repl.it/@mistlog/typedraft-quick-start
 
+Then Let’s get started!
+
+# TypeDraft in 5 minutes
+
+You can install it globally to use it as a CLI tool:
+```shell
+npm i -g typedraft
+```
+
+In your editor, type the following Typescript code in foo.tsx:
+
+```typescript
+export class Foo {
+    static foo: number;
+}
+
+<Foo/> + function Test(this: Foo, a: number, b: string){
+    //@ts-ignore
+    <Bar/>;
+    return a.toString()+b;
+};
+
+function Bar(this: Foo, a: number, b: string){
+    a += Foo.foo;
+    //@ts-ignore
+    <Nested/>
+    console.log("bar");
+}
+
+function Nested(){
+    console.log("nested");
+}
+```
+
+then, run:
+
+```shell
+td ./foo.tsx
+```
+
+and you will get ```foo.ts``` as:
+
+```typescript
+export class Foo {
+  static foo: number;
+
+  Test(a: number, b: string) {
+    a += Foo.foo;
+    console.log("nested");
+    console.log("bar");
+    return a.toString() + b;
+  }
+
+}
+```
+
+That's the basics of typedraft!
+
+# Concept
+
+## Local Context
+
+The function declaration ```Nested``` and ```Bar```are called local context. You can change the order of them because it's just plain function declaration, thus you can put important context first and let the code follows your design.
+
+The params in local context function declaration are not "real" params, they are identifiers used in this context, we write them just for compiler and avoid "undefined ... found". In this way, you still get the full power of typescript.
+
+## DSL
+You can also use DSL in local context, for example, update ```Nested```:
+
+```diff typescript
+function Nested()
+{
+    console.log("nested");
+
++   let value: string | number;
++   //@ts-ignore
++   <TestDSL/>;
+}
+```
+
+and add ```TestDSL```:
+
+```typescript
+function TestDSL(value: number | string) {
+    "use match";
+    (value: "a") => {
+        console.log("do something")
+    }
+
+    (value: 1) => {
+        console.log("value is 1...")
+    }
+
+    () => {
+        console.log("this is default")
+    }
+}
+```
+
+rerun, and you will get:
+
+```diff
+export class Foo {
+  static foo: number;
+
+  Test(a: number, b: string) {
+    a += Foo.foo;
+    console.log("nested");
++    let value: string | number;
+
++    if (value === "a") {
++      console.log("do something");
++    } else if (value === 1) {
++      console.log("value is 1...");
++    } else {
++      console.log("this is default");
++    }
+
+    console.log("bar");
+    return a.toString() + b;
+  }
+
+}
+```
+
+The "match" DSL is provided with typedraft, and you can create your own DSLs: https://repl.it/@mistlog/typedraft-simple-dsl. Or you can inspect the implementation of [match](https://github.com/mistlog/typedraft/blob/master/source-view/dsl/draft-dsl-match.md). [unit test cases](https://github.com/mistlog/typedraft/blob/master/test/dsl/dsl.test.ts) are also good document.
+
+The interface of DSL is:
+
+```typescript
+export interface IDSL {
+    Transpile(block: Array<Statement>): Array<Statement>;
+}
+```
+
+Thus a DSL is just a "statements to statements" translator. TypeDraft uses babel to transform your code, thus "write a DSL" === "write a babel plugin", but it can be applied in any part of your code. You can treat this feature as "local babel".
 
