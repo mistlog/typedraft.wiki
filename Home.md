@@ -9,7 +9,10 @@ You can have a try directly in https://repl.it/@mistlog/typedraft-quick-start
 Then Let’s get started!
 
 * [TypeDraft in 5 minutes](https://github.com/mistlog/typedraft/wiki#typedraft-in-5-minutes)
-* Concept
+* [Concept](https://github.com/mistlog/typedraft/wiki#concept)
+  * [Local Context](https://github.com/mistlog/typedraft/wiki#local-context)
+  * [DSL](https://github.com/mistlog/typedraft/wiki#dsl)
+  * [Literate Programming](https://github.com/mistlog/typedraft/wiki#literate-programming)
 
 # TypeDraft in 5 minutes
 
