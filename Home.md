@@ -14,6 +14,18 @@ Then Let’s get started!
   * [DSL](https://github.com/mistlog/typedraft/wiki#dsl)
   * [Literate Programming](https://github.com/mistlog/typedraft/wiki#literate-programming)
 
+Or dive into examples:
+## [TypeDraft](https://github.com/mistlog/typedraft/tree/master/source-view)
+
+Typedraft is written in itself, instead of reading code, you may want to read document generated from code, because it's [in the order demanded by the logic and flow of our thoughts](https://en.wikipedia.org/wiki/Literate_programming). You can find them in [source-view](https://github.com/mistlog/typedraft/tree/master/source-view). Some examples are:
+
+* [module](https://github.com/mistlog/typedraft/blob/master/source-view/code-object/module.md)
+* [local context](https://github.com/mistlog/typedraft/blob/master/source-view/code-object/local-context.md)
+* [method](https://github.com/mistlog/typedraft/blob/master/source-view/code-object/method.md)
+* [class](https://github.com/mistlog/typedraft/blob/master/source-view/code-object/export-class.md)
+* [transcriber](https://github.com/mistlog/typedraft/blob/master/source-view/core/transcriber.md)
+* [plugin-local-context](https://github.com/mistlog/typedraft/blob/master/source-view/plug-in/draft-plugin-local-context.md)
+
 # TypeDraft in 5 minutes
 
 You can install it globally to use it as a CLI tool:
