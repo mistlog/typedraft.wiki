@@ -173,7 +173,7 @@ The interface of DSL is:
 
 ```typescript
 export interface IDSL {
-    Transpile(block: Array<Statement>): Array<Statement>;
+    Transcribe(block: Array<Statement>): Array<Statement>;
 }
 ```
 
